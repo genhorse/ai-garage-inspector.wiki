@@ -1,4 +1,4 @@
-``` markdown
+```mermaid
 sequenceDiagram
     participant D as Developer
     participant J as Jenkins
