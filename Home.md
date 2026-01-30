@@ -1,3 +1,4 @@
+```markdown
 sequenceDiagram
     participant D as Developer
     participant J as Jenkins
@@ -16,3 +17,4 @@ sequenceDiagram
     J->>S: Run Scan (Build #2)
     S-->>J: Status: SUCCESS
     Note over J: Build #2 Green
+```
