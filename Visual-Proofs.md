@@ -9,3 +9,9 @@ The screenshot below shows the Jenkins pipeline history. Notice **Build #1** fai
 In this SonarQube view, you can see how the AI refactored the code. It didn't just fix the "Identical Expression" bug; it also added professional comments and followed PEP8 standards.
 
 ![SonarQube Code](https://github.com/genhorse/ai-garage-inspector/blob/main/docs/img/sonar_issues.png?raw=true)
+
+### 3. AI Processing (Ollama Logs)
+
+This final proof shows the DeepSeek-Coder model in action. The logs capture the moment when the local AI agent receives the buggy code from Jenkins and generates a valid patch, demonstrating real-time remediation.
+
+![Ollama Logs](https://github.com/genhorse/ai-garage-inspector/raw/main/docs/img/ollama_logs.png?raw=true)
